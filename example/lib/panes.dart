@@ -81,7 +81,7 @@ class FilesPane extends StatelessWidget {
       'assets/',
       'characters/',
     ];
-    return Container(
+    return ColoredBox(
       color: Theme.of(context).colorScheme.surfaceContainerLow,
       child: ListView(
         children: [
