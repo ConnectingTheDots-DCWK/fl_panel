@@ -15,3 +15,10 @@ example/.dart_tool/
 
 # Internal notes for whoever works on the package; the README is what pub.dev shows.
 CLAUDE.md
+
+# The hooks', CI's and the editor's configuration, for working on this package.
+.claude/
+.editorconfig
+.pre-commit-config.yaml
+mise.toml
+/tool/

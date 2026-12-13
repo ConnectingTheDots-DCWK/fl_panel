@@ -357,12 +357,12 @@ void main() {
     final c = controller();
     await pump(tester, c);
     for (final id in ['a', 'a2', 'b']) {
-      c.close(id);
+      await c.close(id);
     }
     await tester.pump();
     expect(root(c), isA<SinglePanel>());
     expect(find.byType(DividerHandle), findsNothing);
-    c.close('c');
+    await c.close('c');
     await tester.pump();
     expect(c.rootOf('main'), isNull);
     expect(find.byType(PanelHeader), findsNothing);
